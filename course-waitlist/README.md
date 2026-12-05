@@ -4,7 +4,7 @@ Enrollment, drop and FIFO waitlist promotion for **one course offering**. No sta
 was supplied, so this uses the assessment's fallback: a small in-memory Python service.
 
 - Design: [DESIGN.md](DESIGN.md)
-- AI prompt and use record: [AI_USAGE.md](AI_USAGE.md)
+- Use record: [AI_USAGE.md](AI_USAGE.md)
 
 ## Setup and run
 
